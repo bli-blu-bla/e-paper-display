@@ -1,0 +1,54 @@
+site_name: ESP32 E-Paper Weather Display
+site_description: ESP32-based weather station with E-Paper display in IKEA frame
+site_author: BliBluBla
+repo_url: https://github.com/bli-blu-bla/e-paper-display
+repo_name: bli-blu-bla/e-paper-display
+use_directory_urls: false
+
+theme:
+  name: material
+  language: de
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search:
+      lang: de
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+
+nav:
+  - Home: index.md
+  - Erste Schritte: getting-started.md
+  - Einstellungen: configuration.md
+  - Zusammenbau: assembly.md
+  - Extras:
+    - Akkus Parallel: https://minghongpower.com/de/blog/wiring-batteries-in-parallel/
+    - Schriftarten konvertieren: font-conversion.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yourusername

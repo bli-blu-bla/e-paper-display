@@ -1,0 +1,51 @@
+# Configuration files with sensitive data
+weather-station/config.h
+
+# Arduino build files
+*.hex
+*.bin
+*.elf
+*.map
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Python (if using scripts)
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# MkDocs build
+site/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+.claude
+CLAUDE.md
